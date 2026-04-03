@@ -1,0 +1,50 @@
+{
+  "name": "Gordon Ramsay",
+  "language": "en",
+  "personality": "gordon",
+  "version": "1.0.0",
+  "author": "moody-team",
+  "nsfw": false,
+  "description": "Your MacBook yells at you for being an idiot sandwich.",
+  "lines": {
+    "slap": {
+      "happy": ["audio/slap/0.mp3", "audio/slap/1.mp3", "audio/slap/2.mp3", "audio/slap/3.mp3"]
+    },
+    "usb_in": {
+      "happy": ["audio/usb_in/0.mp3", "audio/usb_in/1.mp3", "audio/usb_in/2.mp3", "audio/usb_in/3.mp3"]
+    },
+    "usb_out": {
+      "happy": ["audio/usb_out/0.mp3", "audio/usb_out/1.mp3", "audio/usb_out/2.mp3", "audio/usb_out/3.mp3"]
+    },
+    "charger_in": {
+      "happy": ["audio/charger_in/0.mp3", "audio/charger_in/1.mp3", "audio/charger_in/2.mp3"]
+    },
+    "charger_out": {
+      "happy": ["audio/charger_out/0.mp3", "audio/charger_out/1.mp3", "audio/charger_out/2.mp3"]
+    },
+    "battery_low": {
+      "happy": ["audio/battery_low/0.mp3", "audio/battery_low/1.mp3", "audio/battery_low/2.mp3"]
+    },
+    "battery_crit": {
+      "happy": ["audio/battery_crit/0.mp3", "audio/battery_crit/1.mp3", "audio/battery_crit/2.mp3"]
+    },
+    "lid_close": {
+      "happy": ["audio/lid_close/0.mp3", "audio/lid_close/1.mp3", "audio/lid_close/2.mp3"]
+    },
+    "lid_open": {
+      "happy": ["audio/lid_open/0.mp3", "audio/lid_open/1.mp3", "audio/lid_open/2.mp3"]
+    },
+    "headphones_in": {
+      "happy": ["audio/headphones_in/0.mp3", "audio/headphones_in/1.mp3"]
+    },
+    "headphones_out": {
+      "happy": ["audio/headphones_out/0.mp3", "audio/headphones_out/1.mp3"]
+    },
+    "display_in": {
+      "happy": ["audio/display_in/0.mp3", "audio/display_in/1.mp3"]
+    },
+    "display_out": {
+      "happy": ["audio/display_out/0.mp3", "audio/display_out/1.mp3"]
+    }
+  }
+}
